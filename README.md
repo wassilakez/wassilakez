@@ -10,8 +10,6 @@ Focused on developing high-quality code and functional software solutions.
 
 * Working on improving my Software Architecture skills.
 * Exploring new ways to write cleaner and more efficient code.
-* Feel free to ask me about Java or PHP development.
-  
-### 🔗 Connect with me
 
- **LinkedIn:** https://www.linkedin.com/in/wassila-kezmane-a9b1763a9
+  
+
